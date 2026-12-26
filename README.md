@@ -26,3 +26,7 @@ V2.0.1: Balige capital, five Batak regions, 40 total regions, camera starts focu
 - Construction validation shared by UI and action, one trade direction per commodity, safe research and cancellation indices, automatic pause for events/end date.
 - Retains V2.0.1 save slot and Balige map. Resume time manually after choosing an event.
 - Tested JavaScript syntax and 120 monthly ticks plus all menu render functions using a mock DOM. Actual browser pointer interactions not tested.
+
+V2.0.3: royal CSS, nested tooltips (650ms, Esc), actual monthly history charts (120 samples), occupation donut, six SVG commodity icons, two stylized SVG event scenes. Same save slot. Browser interactions not tested.
+
+V2.0.4: statecraft.js adds technology-gated laws, institutions, regional trade partners and six-month diplomatic crises. New save slot. Regional trade uses existing market clearing; NPC inventories, shared bloc market, and full warfare are not implemented. Browser runtime not verified.
