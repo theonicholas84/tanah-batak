@@ -8,3 +8,8 @@ Campaign 1600–2000 (4800 monthly turns). Adds seven national ideas, three prov
 
 ## V1.9.2
 Adds national missions, modifier panel, province resource multipliers, estimated social groups, local investment funds, fiscal controls and diplomatic research acceleration. Resource potentials are fictional balancing values. Social groups are estimates, not independent POP agents. Military budget affects costs only; research acceleration uses diplomatic contacts, not NPC technology inventories. New save slot batakV192.
+
+## V1.9.4
+Map-first UI, cursor-anchored scroll zoom (1–12x), drag pan, home focus, population lens, animated pixel inhabitants. New save slot. Pixel art is decorative, not transport simulation.
+
+V1.9.6: regional NPC treasury, construction, research, army and shared diplomacy; decorative terrain. NPCs do not yet wage autonomous wars. Fictionalized borders.
