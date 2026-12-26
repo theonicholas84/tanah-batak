@@ -18,3 +18,11 @@ V1.9.6: regional NPC treasury, construction, research, army and shared diplomacy
 Persistent seven household cohorts, gradual occupational mobility, income and savings, household basket affordability, domestic migration of unemployed people, and estimated demographic flows. NPC cohorts are initial estimates only. Household purchases are a separate affordability model, not yet fed back into market clearing. Birth/death counts are inferred from net population change. New save slot.
 
 V2.0: industry-specific methods, household demand, indicative local prices, boot diagnostics and layout fixes. Browser navigation blocked by environment policy; VM smoke test only.
+
+V2.0.1: Balige capital, five Batak regions, 40 total regions, camera starts focused on capital, readable zoom labels, updated missions, new save slot. Province boundaries are simplified game geometry. Browser interaction and full campaign balance not verified.
+
+## V2.0.2 — Core Mechanics & Tooltips
+- Contextual hover/focus help for construction, research, development, diplomacy, recruitment, map and national statistics; disabled construction explains prerequisites.
+- Construction validation shared by UI and action, one trade direction per commodity, safe research and cancellation indices, automatic pause for events/end date.
+- Retains V2.0.1 save slot and Balige map. Resume time manually after choosing an event.
+- Tested JavaScript syntax and 120 monthly ticks plus all menu render functions using a mock DOM. Actual browser pointer interactions not tested.
