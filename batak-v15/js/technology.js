@@ -1,0 +1,7 @@
+// Existing technology IDs remain stable.
+tree.push(['Rotasi tanaman',1600,25,[0],'Pertanian'],['Pengelolaan hutan',1600,30,[0],'Pertanian'],['Jalan dagang',1600,30,[2],'Ekonomi'],['Birokrasi huta',1600,35,[2],'Administrasi'],['Metalurgi',1650,55,[1],'Produksi'],['Sekolah dagang',1650,55,[4],'Administrasi'],['Pasar regional',1700,65,[3,11],'Ekonomi'],['Pemintalan mekanis',1750,85,[5,13],'Produksi'],['Kredit usaha',1750,75,[6],'Ekonomi'],['Administrasi modern',1800,95,[12,14],'Administrasi'],['Rel dan transportasi',1850,130,[7,15],'Ekonomi'],['Agronomi modern',1850,110,[9,7],'Pertanian'],['Elektrifikasi',1880,180,[8,19],'Produksi']);
+const effects=[['Sawah +20%',0,.2],['Perkakas +20%',5,.2],['Kapasitas perdagangan +10'],['ADM +2'],['TECH +3'],['Tenun +25%',4,.25],['Investasi perusahaan'],['Produksi industri +25%',5,.25],['Industri +30%',5,.3],['Sawah +25%',0,.25],['Kayu +30%',2,.3],['Kapasitas perdagangan +10'],['ADM +3'],['Besi +35%',3,.35],['TECH +4'],['Kapasitas perdagangan +20'],['Tenun +40%',4,.4],['Investasi perusahaan'],['ADM +5'],['Kapasitas perdagangan +30'],['Sawah +50%',0,.5],['Jasa +50%',9,.5]];
+const has=i=>S.unlocked.includes(i); const duration=i=>6+Math.floor(i/2);
+admRate=()=>2+own().length+own().reduce((a,r)=>a+r.b[6]*.3,0)+(has(3)?2:0)+(has(12)?3:0)+(has(18)?5:0);
+techRate=()=>2+pop()/1000+(has(4)?3:0)+(has(14)?4:0);
+sectors.push(['Perusahaan kehutanan',10,2],['Perusahaan tambang',13,3],['Perusahaan transportasi',19,7],['Perusahaan jasa listrik',21,9]);
