@@ -60,3 +60,7 @@ progress{height:10px}.meter div{transition:width .5s}
 @media(max-width:780px){body #nav{left:3px;width:60px}body #nav button strong{width:34px;height:34px;font-size:17px}body main #panel{left:68px;width:calc(100% - 72px)}#compass{display:none}}
 @media(max-width:600px){body header{height:auto}#clock{grid-column:2/-1;grid-row:1}body #nav{top:130px;max-height:calc(100dvh - 185px)}}
 @media(prefers-reduced-motion:reduce){#toast.show{opacity:1;animation:none!important}}
+.sealabel{font:italic 9px Georgia!important;letter-spacing:2px;fill:#35586a!important;stroke:none!important;text-anchor:middle}
+#map polygon.region{transition:fill .5s,filter .2s,stroke-width .2s}
+.meter div{transition:width .7s cubic-bezier(.2,.8,.3,1)}
+.ig{display:flex;gap:12px;align-items:center}.ig>div{flex:1}.ig small{display:block}.ig .medal{flex:none}

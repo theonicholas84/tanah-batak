@@ -1,13 +1,13 @@
 // Persistent map camera, pointer anchored zoom and world-first interface.
 const atlas=document.getElementById('map');
 let cameraX=0,cameraY=0,drag=null,suppressClick=false;
-function cameraClamp(){cameraX=clamp(cameraX,0,620-620/mapZoom);cameraY=clamp(cameraY,0,550-550/mapZoom);}
+function cameraClamp(){const fit=(v,a,b)=>b<a?(a+b)/2:clamp(v,a,b);cameraX=fit(cameraX,-20,1090-620/mapZoom);cameraY=fit(cameraY,-50,550-550/mapZoom);}
 applyZoom=function(){cameraClamp();atlas.setAttribute('viewBox',`${cameraX} ${cameraY} ${620/mapZoom} ${550/mapZoom}`);document.querySelector('.map').classList.toggle('close-world',mapZoom>=2.5);document.querySelector('.map').classList.toggle('far-world',mapZoom<2.5);document.getElementById('zoomread194')?.replaceChildren(Math.round(mapZoom*100)+'%');atlas.querySelectorAll('text').forEach((t,i)=>{if(i<5)t.style.display=mapZoom>=2.5||i===selected?'':'none';});};
-function zoomAt194(factor,x,y){let old=mapZoom;mapZoom=clamp(old*factor,1,12);cameraX=x-(x-cameraX)*old/mapZoom;cameraY=y-(y-cameraY)*old/mapZoom;applyZoom();}
+function zoomAt194(factor,x,y){let old=mapZoom;mapZoom=clamp(old*factor,.55,12);cameraX=x-(x-cameraX)*old/mapZoom;cameraY=y-(y-cameraY)*old/mapZoom;applyZoom();}
 function mapPoint194(x,y){let p=atlas.createSVGPoint();p.x=x;p.y=y;return p.matrixTransform(atlas.getScreenCTM().inverse());}
 atlas.addEventListener('wheel',e=>{e.preventDefault();let p=mapPoint194(e.clientX,e.clientY);zoomAt194(Math.exp(-e.deltaY*.0015),p.x,p.y);},{passive:false});
 zoomMap=function(n){zoomAt194(n>0?1.3:1/1.3,cameraX+310/mapZoom,cameraY+275/mapZoom);};
-resetMap=function(){mapZoom=1;cameraX=0;cameraY=0;applyZoom();};
+resetMap=function(){mapZoom=.56;cameraX=0;cameraY=-200;applyZoom();};
 function focusHome194(){let i=S.regions.findIndex(r=>r.own);if(i<0)return;mapZoom=5;cameraX=center193[i][0]-310/mapZoom;cameraY=center193[i][1]-275/mapZoom;applyZoom();}
 atlas.addEventListener('pointerdown',e=>{if(e.button!==0&&e.button!==1)return;let p=mapPoint194(e.clientX,e.clientY);drag={id:e.pointerId,x:e.clientX,y:e.clientY,cx:cameraX,cy:cameraY,scale:atlas.getScreenCTM().a,moved:false};});
 window.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;let dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.hypot(dx,dy)>5)drag.moved=true;if(drag.moved){cameraX=drag.cx-dx/drag.scale;cameraY=drag.cy-dy/drag.scale;atlas.classList.add('dragging');applyZoom();}});
