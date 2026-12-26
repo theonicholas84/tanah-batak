@@ -30,3 +30,11 @@ V2.0.1: Balige capital, five Batak regions, 40 total regions, camera starts focu
 V2.0.3: royal CSS, nested tooltips (650ms, Esc), actual monthly history charts (120 samples), occupation donut, six SVG commodity icons, two stylized SVG event scenes. Same save slot. Browser interactions not tested.
 
 V2.0.4: statecraft.js adds technology-gated laws, institutions, regional trade partners and six-month diplomatic crises. New save slot. Regional trade uses existing market clearing; NPC inventories, shared bloc market, and full warfare are not implemented. Browser runtime not verified.
+
+## V2.0.5 — Event Framework & 1900 Campaign
+- Campaign stops January 1900 (3600 monthly turns); new save slot.
+- `js/events-data.js` holds 10 weighted event definitions with year, eligibility, cooldown and decisions; `js/events.js` handles selection, effects, pause, modal and saved history.
+- Reuses two existing SVG illustrations. Effects currently limited to treasury, legitimacy and research points. No unique portraits or NPC events yet.
+- Council democracy unlock moved to 1880; post-1900 technology IDs retained internally for compatibility but their era tabs are hidden.
+
+V2.0.6: profile flag (fictional), full-screen technology grid, direct attack using existing conflict resolution, delayed tooltips and reduced-motion support. Existing save slot retained. Browser testing pending.
