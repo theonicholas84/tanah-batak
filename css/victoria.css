@@ -1,0 +1,62 @@
+/* Tema "Kabinet Raja": gaya grand strategy abad ke-19, ornamen gorga */
+:root{--brass:#c8a45d;--brass-hi:#f3dc9c;--brass-lo:#6e5326;--navy:#14252e;--paper:#efe3c2;--red:#8c2f24;
+--leather:repeating-linear-gradient(45deg,#ffffff05 0 2px,transparent 2px 5px),linear-gradient(160deg,#213c47,#0f1d25 75%)}
+body header,body #nav,main #panel,main #outliner,body footer,body #legend,body #maptools{background:var(--leather);border:2px solid var(--brass);box-shadow:inset 0 0 0 3px #0b161c,inset 0 0 0 4px #c8a45d66,0 8px 22px #000a}
+body header{border-width:0 0 3px;height:76px;overflow:visible}
+header:after{content:'';position:absolute;left:0;right:0;top:100%;height:6px;margin-top:3px;pointer-events:none;background:repeating-linear-gradient(90deg,var(--red) 0 10px,#111 10px 14px,var(--paper) 14px 17px,#111 17px 21px)}
+body #flag206{transform:none;border:3px ridge var(--brass-hi);border-radius:3px}
+#flag206 img{animation:wave 4s ease-in-out infinite}
+header #stats button{position:relative;border:1px solid #c8a45d55;background:linear-gradient(#0a151b,#182d36);border-radius:3px;padding:4px 14px;min-width:84px;text-align:center;font:600 16px Georgia}
+header #stats>b{display:none}
+.up{animation:up 1.1s}.down{animation:down 1.1s}
+#clock{display:flex;align-items:center;gap:4px;padding:4px 8px 8px;position:relative;border:2px solid var(--brass);border-radius:4px 4px 16px 16px;background:linear-gradient(#263f49,#0c181f);flex:none}
+#date{font:700 15px Georgia;color:var(--brass-hi);min-width:92px;text-align:center}
+#clock button{width:34px;height:34px;padding:0;border-radius:50%}
+#clock button:last-of-type{width:auto;border-radius:17px;padding:0 10px}
+#clock button.on{background:radial-gradient(#f3dc9c,#a57c32);color:#1b1408}
+#days{position:absolute;left:12px;right:12px;bottom:3px;height:3px;background:#0008}
+#days i{display:block;height:100%;width:0;background:var(--brass-hi)}
+[data-speed="1"] #days i{animation:days 1.8s linear infinite}[data-speed="3"] #days i{animation:days .6s linear infinite}
+body button{border-color:var(--brass-lo);border-radius:3px;text-shadow:0 1px 1px #0008}
+body button:hover:enabled{box-shadow:0 0 0 1px var(--brass-hi),0 0 12px #f3dc9c66}
+body button:active:enabled{transform:translateY(1px)}
+body #nav{top:92px;bottom:auto;left:10px;width:82px;max-height:calc(100dvh - 146px);padding:8px 6px;border-radius:6px}
+body #nav button{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;padding:4px 0;background:none;box-shadow:none;min-height:0}
+body #nav button strong{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:2px solid var(--brass);background:radial-gradient(circle at 35% 30%,#3d6a70,#10242b);box-shadow:0 0 0 2px #0b161c,0 0 0 3px var(--brass-lo),0 4px 6px #0008;font-size:21px;color:var(--brass-hi);transition:transform .18s}
+#nav button:hover strong{transform:scale(1.12) rotate(-4deg)}
+body #nav button.active strong{background:radial-gradient(circle at 35% 30%,#c4553a,#5c1c17)}
+#nav button.alert21 strong{animation:pulse 1.2s infinite}
+body main #panel{left:102px;right:auto;top:12px;bottom:12px;width:min(410px,calc(100% - 114px));z-index:8;border-radius:4px}
+main #panel.enter{animation:enter .28s cubic-bezier(.2,.8,.3,1)}
+#panel h2{text-align:center;padding:10px 24px;border:solid var(--brass);border-width:2px 0;border-image:none;background:linear-gradient(90deg,transparent,#8c2f24cc 18% 82%,transparent);font:small-caps 700 22px Georgia}
+#panel h2:before{content:'❖ ';color:var(--brass)}body #panel h2:after{content:' ❖';color:var(--brass)}
+#panel h3{display:flex;align-items:center;gap:8px}#panel h3:after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--brass),transparent)}
+body #panel .sub21{background:#10222b;border-bottom:2px solid var(--brass);gap:2px}
+body .sub21 button{border-radius:8px 8px 0 0}
+body .sub21 button.active{background:linear-gradient(#f3dc9c,#b58d43);color:#1d1507;text-shadow:none}
+body #panel .tile{border:1px solid #c8a45d66;box-shadow:inset 0 0 0 2px #0004;transition:border-color .2s,transform .2s}
+body #panel .tile:hover{border-color:var(--brass-hi);transform:translateX(2px)}
+body main:not(.panel-closed) #outliner{display:none}
+@media(min-width:1100px){body main:not(.panel-closed) #outliner{display:block}}
+#outliner h3{text-align:center;border-bottom:3px double var(--brass)}
+body #outliner button{margin-top:6px;border:1px solid #c8a45d55;border-left:4px solid var(--brass);background:#0005}
+progress{height:10px}.meter div{transition:width .5s}
+#royalTip202,.royal-tip{background:var(--paper)!important;color:#2b2012!important;border:3px double var(--brass-lo)!important;border-radius:3px;box-shadow:0 6px 18px #0009;white-space:pre-line}
+#royalTip202 *,.royal-tip *{color:inherit!important}
+.corner{position:absolute;width:26px;height:26px;border:3px solid var(--brass-hi);border-width:3px 0 0 3px;pointer-events:none;z-index:7}
+.c1{left:5px;top:5px}.c2{right:5px;top:5px;transform:rotate(90deg)}.c3{right:5px;bottom:5px;transform:rotate(180deg)}.c4{left:5px;bottom:5px;transform:rotate(270deg)}
+#compass{position:absolute;right:250px;bottom:70px;width:90px;height:90px;opacity:.55;pointer-events:none;z-index:2}
+#compass g{transform-origin:50px 50px;animation:sway 7s ease-in-out infinite}
+#toast{position:fixed;left:50%;top:96px;transform:translateX(-50%);z-index:50;max-width:min(440px,90vw);padding:12px 28px;text-align:center;background:var(--paper);color:#2b2012;border:3px double var(--brass-lo);box-shadow:0 8px 24px #000a;pointer-events:none;opacity:0}
+#toast.show{animation:toast 3.6s both}
+@keyframes wave{50%{transform:skewY(3deg)}}
+@keyframes up{30%{box-shadow:0 0 14px #7fd59a;color:#a6f0b8}}
+@keyframes down{30%{box-shadow:0 0 14px #e0705a;color:#ff9c88}}
+@keyframes days{to{width:100%}}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #e0533a55,0 0 18px #ff6a4a}}
+@keyframes enter{from{opacity:0;transform:translateX(-40px)}}
+@keyframes sway{50%{transform:rotate(7deg)}}
+@keyframes toast{0%{opacity:0;margin-top:-20px}10%,85%{opacity:1;margin-top:0}100%{opacity:0}}
+@media(max-width:780px){body #nav{left:3px;width:60px}body #nav button strong{width:34px;height:34px;font-size:17px}body main #panel{left:68px;width:calc(100% - 72px)}#compass{display:none}}
+@media(max-width:600px){body header{height:auto}#clock{grid-column:2/-1;grid-row:1}body #nav{top:130px;max-height:calc(100dvh - 185px)}}
+@media(prefers-reduced-motion:reduce){#toast.show{opacity:1;animation:none!important}}
