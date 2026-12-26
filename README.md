@@ -13,3 +13,8 @@ Adds national missions, modifier panel, province resource multipliers, estimated
 Map-first UI, cursor-anchored scroll zoom (1–12x), drag pan, home focus, population lens, animated pixel inhabitants. New save slot. Pixel art is decorative, not transport simulation.
 
 V1.9.6: regional NPC treasury, construction, research, army and shared diplomacy; decorative terrain. NPCs do not yet wage autonomous wars. Fictionalized borders.
+
+## V1.9.7 Living Society
+Persistent seven household cohorts, gradual occupational mobility, income and savings, household basket affordability, domestic migration of unemployed people, and estimated demographic flows. NPC cohorts are initial estimates only. Household purchases are a separate affordability model, not yet fed back into market clearing. Birth/death counts are inferred from net population change. New save slot.
+
+V2.0: industry-specific methods, household demand, indicative local prices, boot diagnostics and layout fixes. Browser navigation blocked by environment policy; VM smoke test only.
